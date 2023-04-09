@@ -7,6 +7,8 @@
 [Durum Sayfası](https://www.google.com) Hizmetlerin sağlıklı çalışması hakkında bilgi veren sayfa
 
 
+
+
 ## Takım Araçları
 
 [Slack](https://www.slack.com) Ürün geliştiricilerin ürün ile ilgili iletişime geçtikleri kanal
